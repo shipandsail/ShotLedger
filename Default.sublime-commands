@@ -1,0 +1,4 @@
+[
+  { "caption": "Shot Ledger: Insert Log Entry", "command": "shot_ledger_insert_entry" },
+  { "caption": "Shot Ledger: Days Until Shot Day", "command": "shot_ledger_countdown" }
+]

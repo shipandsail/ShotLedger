@@ -1,0 +1,1 @@
+Shot Ledger installed. Open the command palette and type "Shot Ledger".
